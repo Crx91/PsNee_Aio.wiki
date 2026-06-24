@@ -22,5 +22,5 @@ Features:
 
 Supported MCU:
 - Ch32v003f4p6
-- Ch32v003f4u6 (PCB and schematics not available at the moment)
+- Ch32v003f4u6
 
